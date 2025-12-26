@@ -1,0 +1,4 @@
+﻿  sdrplay_test.c
+C:\Users\ASUS\Desktop\SDR_Coding\SDR_final\SDR_final\SDRTEST_C\sdrplay_test.c(264,13): warning C4013: '_kbhit' 未定義; 假設 extern 傳回整數
+C:\Users\ASUS\Desktop\SDR_Coding\SDR_final\SDR_final\SDRTEST_C\sdrplay_test.c(265,24): warning C4013: '_getch' 未定義; 假設 extern 傳回整數
+  SDRTEST_C.vcxproj -> C:\Users\ASUS\Desktop\SDR_Coding\SDR_final\SDR_final\SDRTEST_C\x64\Debug\SDRTEST_C.exe
